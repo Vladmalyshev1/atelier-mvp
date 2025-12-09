@@ -1,0 +1,15 @@
+{
+  "short_name": "Шторы CRM",
+  "name": "CRM для шторного ателье",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e91e63",
+  "icons": [
+    {
+      "src": "/logo192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
